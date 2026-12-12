@@ -1,12 +1,12 @@
 
 {
   "username": "parent001",
-  "password": "ChangeMe123!",
+  "password": "Struthi321!",
   "parentName": "Mangalpally Sruthi",
 
   "students": [
     {
-      "studentId": "MATH001",
+      "studentId": "OEL-MATH-002",
       "name": "Jainesh",
       "grade": "Grade 6",
       "programme": "Mathematics",
@@ -18,18 +18,18 @@
           "title": "Jainesh Progress Report",
           "type": "report",
           "date": "2026-12-01",
-          "url": "documents/jainesh/progress-report.pdf"
+          "url": "documents/jainesh/OEL-MATH-2026-002-pr.pdf"
         },
         {
-          "title": "Jainesh Assessment Report",
+          "title": "Jainesh Certificate",
           "type": "report",
           "date": "2026-12-05",
-          "url": "documents/jainesh/assessment-report.pdf"
+          "url": "documents/jainesh/OEL-MATH-2026-002-cer.pdf"
         }
       ]
     },
     {
-      "studentId": "MATH002",
+      "studentId": "OEL-MATH-001",
       "name": "Dhriti",
       "grade": "Grade 8",
       "programme": "Mathematics",
@@ -41,7 +41,13 @@
           "title": "Dhriti Progress Report",
           "type": "report",
           "date": "2026-12-01",
-          "url": "documents/dhriti/progress-report.pdf"
+          "url": "documents/dhriti/OEL-MATH-2026-001-pr.pdf"
+        },
+        {
+          "title": "Dhriti Certificate",
+          "type": "report",
+          "date": "2026-12-01",
+          "url": "documents/dhriti/OEL-MATH-2026-002-cer.pdf"
         }
       ]
     }
