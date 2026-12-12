@@ -1,0 +1,126 @@
+
+{
+  "portalName": "eduspace Parent Portal",
+  "version": 1,
+
+  "parents": [
+    {
+      "id": "parent-demo-001",
+      "name": "Demo Parent",
+      "username": "parentdemo",
+      "password": "ChangeMe123!",
+      "email": "parent@example.com",
+
+      "studentIds": [
+        "student-jainesh",
+        "student-dhriti"
+      ]
+    }
+  ],
+
+  "students": [
+
+    {
+      "id": "student-jainesh",
+      "name": "Jainesh",
+      "studentId": "OEL-STU-001",
+
+      "grade": "Grade 8",
+      "school": "",
+
+      "programme": "Mathematics",
+      "trainer": "Assigned Trainer",
+      "nextClass": "To be updated",
+      "status": "Active",
+
+      "progressPercent": 68,
+
+      "notes": "Learning progress and academic updates.",
+
+      "documents": [
+
+        {
+          "title": "Mathematics Progress Report",
+          "type": "PDF",
+          "date": "2026-12-01",
+          "description": "Monthly academic report",
+          "url": "documents/jainesh/progress-report.pdf"
+        },
+
+        {
+          "title": "Course Completion Certificate",
+          "type": "PDF",
+          "date": "2026-12-01",
+          "description": "Certificate of completion",
+          "url": "documents/jainesh/certificate.pdf"
+        },
+
+        {
+          "title": "Tuition Invoice",
+          "type": "PDF",
+          "date": "2026-12-01",
+          "description": "Monthly tuition invoice",
+          "url": "documents/jainesh/invoice.pdf"
+        }
+
+      ],
+
+      "updates": [
+        {
+          "title": "Progress report updated",
+          "date": "2026-12-01",
+          "description": "Latest mathematics assessment."
+        }
+      ]
+    },
+
+
+    {
+      "id": "student-dhriti",
+      "name": "Dhriti",
+      "studentId": "OEL-STU-002",
+
+      "grade": "Grade 6",
+      "school": "",
+
+      "programme": "Mathematics",
+      "trainer": "Assigned Trainer",
+      "nextClass": "To be updated",
+      "status": "Active",
+
+      "progressPercent": 54,
+
+      "notes": "Learning progress and academic updates.",
+
+      "documents": [
+
+        {
+          "title": "Mathematics Progress Report",
+          "type": "PDF",
+          "date": "2026-12-01",
+          "description": "Monthly academic report",
+          "url": "documents/dhriti/progress-report.pdf"
+        },
+
+        {
+          "title": "Tuition Invoice",
+          "type": "PDF",
+          "date": "2026-12-01",
+          "description": "Monthly tuition invoice",
+          "url": "documents/dhriti/invoice.pdf"
+        }
+
+      ],
+
+      "updates": [
+        {
+          "title": "Student profile created",
+          "date": "2026-12-01",
+          "description": "Academic profile available."
+        }
+      ]
+    }
+
+  ]
+}
+

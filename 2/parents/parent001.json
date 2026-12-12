@@ -1,0 +1,71 @@
+
+{
+  "username": "parent001",
+  "password": "ChangeMe123!",
+  "name": "Jainesh's Parent",
+  "students": [
+    {
+      "studentId": "MATH001",
+      "name": "Jainesh",
+      "grade": "Grade 6",
+      "programme": "US Common Core Mathematics",
+      "trainer": "Saksham Virmani",
+      "progress": 75,
+      "status": "Active",
+      "documents": [
+        {
+          "title": "Monthly Progress Report",
+          "type": "report",
+          "date": "December 2026",
+          "url": "documents/jainesh/progress-report.pdf"
+        },
+        {
+          "title": "Fee Invoice",
+          "type": "invoice",
+          "date": "December 2026",
+          "url": "documents/jainesh/invoice.pdf"
+        },
+        {
+          "title": "Course Certificate",
+          "type": "certificate",
+          "date": "December 2026",
+          "url": "documents/jainesh/certificate.pdf"
+        }
+      ]
+    },
+    {
+      "studentId": "MATH002",
+      "name": "Dhriti",
+      "grade": "Grade 8",
+      "programme": "US Common Core Mathematics",
+      "trainer": "Saksham Virmani",
+      "progress": 60,
+      "status": "Active",
+      "documents": [
+        {
+          "title": "Monthly Progress Report",
+          "type": "report",
+          "date": "December 2026",
+          "url": "documents/dhriti/progress-report.pdf"
+        },
+        {
+          "title": "Fee Invoice",
+          "type": "invoice",
+          "date": "December 2026",
+          "url": "documents/dhriti/invoice.pdf"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "message": "Welcome to the Math. Parent Portal! Your children's learning information is now available.",
+      "date": "12 December 2026"
+    },
+    {
+      "message": "December learning progress reports have been updated.",
+      "date": "12 December 2026"
+    }
+  ]
+}
+

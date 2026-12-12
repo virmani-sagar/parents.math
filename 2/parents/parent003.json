@@ -1,0 +1,45 @@
+
+{
+  "username": "parent003",
+  "password": "MathParent303!",
+  "name": "Demo Family",
+  "students": [
+    {
+      "studentId": "MATH004",
+      "name": "Student Four",
+      "grade": "Grade 6",
+      "programme": "Mathematics Programme",
+      "trainer": "Saksham Virmani",
+      "progress": 80,
+      "status": "Active",
+      "documents": []
+    },
+    {
+      "studentId": "MATH005",
+      "name": "Student Five",
+      "grade": "Grade 8",
+      "programme": "Mathematics Programme",
+      "trainer": "Saksham Virmani",
+      "progress": 65,
+      "status": "Active",
+      "documents": []
+    },
+    {
+      "studentId": "MATH006",
+      "name": "Student Six",
+      "grade": "Grade 6",
+      "programme": "Mathematics Programme",
+      "trainer": "Saksham Virmani",
+      "progress": 90,
+      "status": "Active",
+      "documents": []
+    }
+  ],
+  "updates": [
+    {
+      "message": "All three student profiles are now available in the parent portal.",
+      "date": "12 December 2026"
+    }
+  ]
+}
+

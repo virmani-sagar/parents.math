@@ -1,0 +1,32 @@
+
+{
+  "username": "parent002",
+  "password": "MathParent2026!",
+  "name": "Student 003's Parent",
+  "students": [
+    {
+      "studentId": "MATH003",
+      "name": "Student 003",
+      "grade": "Grade 6",
+      "programme": "Mathematics Programme",
+      "trainer": "Saksham Virmani",
+      "progress": 45,
+      "status": "Active",
+      "documents": [
+        {
+          "title": "Monthly Progress Report",
+          "type": "report",
+          "date": "December 2026",
+          "url": "documents/student003/progress-report.pdf"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "message": "Your child's Math. programme is active.",
+      "date": "12 December 2026"
+    }
+  ]
+}
+

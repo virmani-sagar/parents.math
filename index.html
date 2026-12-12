@@ -1,0 +1,1042 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parent Portal | Math.</title>
+
+<style>
+:root {
+  --primary: #0756b5;
+  --primary-dark: #06448e;
+  --primary-light: #eaf3ff;
+  --background: #f4f7fc;
+  --white: #ffffff;
+  --text: #172b4d;
+  --muted: #718096;
+  --border: #e3eaf3;
+  --green: #168653;
+  --orange: #e99528;
+  --red: #d94b4b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+button, input {
+  font: inherit;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* LOGIN */
+
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-card {
+  background: var(--white);
+  width: 100%;
+  max-width: 420px;
+  padding: 38px;
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(20, 60, 110, 0.09);
+}
+
+.brand {
+  color: var(--primary);
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand-powered {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+
+.login-heading {
+  margin-top: 35px;
+  margin-bottom: 8px;
+  font-size: 23px;
+}
+
+.login-description {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: var(--primary);
+}
+
+.primary-button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  width: 100%;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background: var(--primary-dark);
+}
+
+.error-message {
+  color: var(--red);
+  font-size: 13px;
+  margin-top: 14px;
+}
+
+.login-footer {
+  margin-top: 25px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* DASHBOARD */
+
+.topbar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 17px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.topbar .brand {
+  font-size: 28px;
+}
+
+.topbar .brand-powered {
+  font-size: 9px;
+}
+
+.logout-button {
+  background: var(--primary-light);
+  color: var(--primary);
+  border: none;
+  padding: 10px 17px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 22px 60px;
+}
+
+.welcome-section {
+  margin-bottom: 25px;
+}
+
+.welcome-section h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.welcome-section p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* SUMMARY */
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+  margin-bottom: 35px;
+}
+
+.summary-card {
+  background: var(--white);
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+}
+
+.summary-card small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.summary-card h2 {
+  font-size: 27px;
+  margin-top: 9px;
+  color: var(--primary);
+}
+
+/* SECTIONS */
+
+.section {
+  margin-top: 35px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.section-heading h2 {
+  font-size: 20px;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.student-name {
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+.student-meta {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 10px;
+  background: #e7f7ef;
+  color: var(--green);
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.progress-area {
+  margin-top: 23px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #e8edf5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 20px;
+}
+
+.student-documents {
+  margin-top: 22px;
+}
+
+.student-documents h4 {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.document-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.document-link a,
+.invoice-link {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.document-link a:hover,
+.invoice-link:hover {
+  text-decoration: underline;
+}
+
+/* INVOICES */
+
+.invoice-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 13px;
+}
+
+.invoice-title {
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+
+.invoice-details {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.invoice-amount {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-top: 8px;
+}
+
+.invoice-status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  background: #e7f7ef;
+  color: var(--green);
+}
+
+.invoice-status.pending {
+  background: #fff3df;
+  color: #a66a0c;
+}
+
+.invoice-status.overdue {
+  background: #ffebeb;
+  color: var(--red);
+}
+
+.invoice-link {
+  display: inline-block;
+  background: var(--primary-light);
+  padding: 11px 15px;
+  border-radius: 8px;
+}
+
+/* UPDATES */
+
+.update-card {
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.update-card:last-child {
+  border-bottom: none;
+}
+
+.update-card h3 {
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.update-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.update-date {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* EMPTY STATES AND FOOTER */
+
+.empty-state {
+  background: var(--white);
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  padding: 25px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 13px;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 25px 15px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.footer strong {
+  color: var(--primary);
+}
+
+@media (max-width: 700px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .student-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .invoice-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .invoice-link {
+    display: inline-block;
+  }
+
+  .dashboard {
+    padding: 27px 15px 45px;
+  }
+
+  .login-card {
+    padding: 27px;
+  }
+
+  .welcome-section h1 {
+    font-size: 23px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN SCREEN -->
+
+<div id="loginScreen" class="login-screen">
+  <div class="login-card">
+
+    <div class="brand">Math.</div>
+    <div class="brand-powered">POWERED BY openEd Labs</div>
+
+    <h2 class="login-heading">Parent Portal</h2>
+
+    <p class="login-description">
+      Sign in to view your children's learning progress,
+      academic documents, invoices and updates.
+    </p>
+
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="username">Parent Username</label>
+        <input
+          type="text"
+          id="username"
+          placeholder="Enter your username"
+          autocomplete="username"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          autocomplete="current-password"
+          required
+        >
+      </div>
+
+      <button type="submit" class="primary-button">
+        Sign In
+      </button>
+
+      <div id="loginError" class="error-message"></div>
+    </form>
+
+    <div class="login-footer">
+      Math. — Powered by openEd Labs
+    </div>
+
+  </div>
+</div>
+
+
+<!-- DASHBOARD SCREEN -->
+
+<div id="dashboardScreen" class="hidden">
+
+  <header class="topbar">
+
+    <div>
+      <div class="brand">Math.</div>
+      <div class="brand-powered">POWERED BY openEd Labs</div>
+    </div>
+
+    <button class="logout-button" onclick="logout()">
+      Logout
+    </button>
+
+  </header>
+
+
+  <main class="dashboard">
+
+    <section class="welcome-section">
+      <h1 id="welcomeName">Welcome!</h1>
+      <p>Your family's learning dashboard.</p>
+    </section>
+
+
+    <!-- SUMMARY -->
+
+    <section class="summary-grid">
+
+      <div class="summary-card">
+        <small>Registered Students</small>
+        <h2 id="studentCount">0</h2>
+      </div>
+
+      <div class="summary-card">
+        <small>Available Documents</small>
+        <h2 id="documentCount">0</h2>
+      </div>
+
+      <div class="summary-card">
+        <small>Parent Updates</small>
+        <h2 id="updateCount">0</h2>
+      </div>
+
+    </section>
+
+
+    <!-- STUDENTS -->
+
+    <section class="section">
+
+      <div class="section-heading">
+        <h2>My Students</h2>
+      </div>
+
+      <div id="studentsContainer" class="student-grid"></div>
+
+    </section>
+
+
+    <!-- ONE PARENT-LEVEL INVOICE SECTION -->
+
+    <section class="section">
+
+      <div class="section-heading">
+        <h2>Invoices & Payments</h2>
+      </div>
+
+      <div id="invoicesContainer"></div>
+
+    </section>
+
+
+    <!-- UPDATES -->
+
+    <section class="section">
+
+      <div class="section-heading">
+        <h2>Announcements & Updates</h2>
+      </div>
+
+      <div class="card" id="updatesContainer"></div>
+
+    </section>
+
+
+    <!-- SUPPORT -->
+
+    <section class="section">
+      <div class="card">
+        <h3>Need Assistance?</h3>
+        <p class="student-meta" style="margin-top:10px;">
+          For queries regarding classes, payments, reports or
+          student progress, contact the openEd Labs team.
+        </p>
+        <p style="margin-top:15px;">
+          <a
+            class="invoice-link"
+            href="mailto:openedlabs@gmail.com"
+          >
+            Contact Support
+          </a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+    <strong>Math.</strong> — POWERED BY openEd Labs
+    <br>
+    Learning. Progress. Achievement.
+  </footer>
+
+</div>
+
+
+<script>
+
+/* SECURITY AND DOCUMENT HELPERS */
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[char]);
+}
+
+function safeDocumentURL(value) {
+  if (typeof value !== "string") return "#";
+
+  const url = value.trim();
+
+  // Allow relative site paths and HTTPS URLs only.
+  if (
+    url.startsWith("/") ||
+    (
+      !url.startsWith("//") &&
+      !url.includes(":") &&
+      !url.startsWith("\\")
+    )
+  ) {
+    return url;
+  }
+
+  try {
+    const parsed = new URL(url, window.location.origin);
+
+    if (parsed.protocol === "https:") {
+      return parsed.href;
+    }
+  } catch (error) {}
+
+  return "#";
+}
+
+function formatAmount(amount, currency) {
+  const number = Number(amount);
+
+  if (!Number.isFinite(number)) return "Amount unavailable";
+
+  try {
+    return new Intl.NumberFormat("en-IN", {
+      style: "currency",
+      currency: currency || "INR",
+      maximumFractionDigits: 2
+    }).format(number);
+  } catch (error) {
+    return escapeHTML(currency || "INR") + " " +
+      number.toLocaleString("en-IN");
+  }
+}
+
+
+/* LOGIN */
+
+document.getElementById("loginForm").addEventListener(
+  "submit",
+  async function(event) {
+
+    event.preventDefault();
+
+    const username = document
+      .getElementById("username")
+      .value.trim();
+
+    const password = document
+      .getElementById("password")
+      .value;
+
+    const errorElement = document.getElementById("loginError");
+
+    errorElement.textContent = "";
+
+    if (!/^[a-zA-Z0-9_-]+$/.test(username)) {
+      errorElement.textContent = "Invalid username.";
+      return;
+    }
+
+    try {
+
+      const response = await fetch(
+        "./parents/" + encodeURIComponent(username) + ".json",
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+        throw new Error("Parent account not found.");
+      }
+
+      const parent = await response.json();
+
+      if (
+        parent.username !== username ||
+        parent.password !== password
+      ) {
+        throw new Error("Incorrect username or password.");
+      }
+
+      showDashboard(parent);
+
+    } catch (error) {
+
+      errorElement.textContent =
+        error.message || "Unable to sign in. Please try again.";
+
+    }
+
+  }
+);
+
+
+/* SHOW DASHBOARD */
+
+function showDashboard(parent) {
+
+  document.getElementById("loginScreen").classList.add("hidden");
+  document.getElementById("dashboardScreen").classList.remove("hidden");
+
+  const students = Array.isArray(parent.students)
+    ? parent.students
+    : [];
+
+  const invoices = Array.isArray(parent.invoices)
+    ? parent.invoices
+    : [];
+
+  const updates = Array.isArray(parent.updates)
+    ? parent.updates
+    : [];
+
+  let documentCount = 0;
+
+  students.forEach(student => {
+    if (Array.isArray(student.documents)) {
+      documentCount += student.documents.length;
+    }
+  });
+
+  document.getElementById("welcomeName").textContent =
+    "Welcome, " + (parent.parentName || "Parent");
+
+  document.getElementById("studentCount").textContent =
+    students.length;
+
+  document.getElementById("documentCount").textContent =
+    documentCount + invoices.length;
+
+  document.getElementById("updateCount").textContent =
+    updates.length;
+
+  renderStudents(students);
+  renderInvoices(invoices);
+  renderUpdates(updates);
+}
+
+
+/* STUDENT CARDS */
+
+function renderStudents(students) {
+
+  const container =
+    document.getElementById("studentsContainer");
+
+  if (!students.length) {
+    container.innerHTML =
+      '<div class="empty-state">No students registered yet.</div>';
+    return;
+  }
+
+  container.innerHTML = students.map(student => {
+
+    const progress = Math.max(
+      0,
+      Math.min(100, Number(student.progress) || 0)
+    );
+
+    const documents = Array.isArray(student.documents)
+      ? student.documents
+      : [];
+
+    const documentHTML = documents.length
+      ? documents.map(doc => `
+          <div class="document-link">
+            <span>${escapeHTML(doc.title)}</span>
+            <a
+              href="${escapeHTML(safeDocumentURL(doc.url))}"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View</a>
+          </div>
+        `).join("")
+      : '<p class="student-meta">No documents available.</p>';
+
+    return `
+
+      <div class="card">
+
+        <h3 class="student-name">
+          ${escapeHTML(student.name)}
+        </h3>
+
+        <div class="student-meta">
+          Student ID: ${escapeHTML(student.studentId || "N/A")}<br>
+          Grade: ${escapeHTML(student.grade || "N/A")}<br>
+          Programme: ${escapeHTML(student.programme || "N/A")}<br>
+          Trainer: ${escapeHTML(student.trainer || "N/A")}
+        </div>
+
+        <span class="status">
+          ${escapeHTML(student.status || "Active")}
+        </span>
+
+        <div class="progress-area">
+
+          <div class="progress-label">
+            <span>Learning Progress</span>
+            <span>${progress}%</span>
+          </div>
+
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              style="width:${progress}%"
+            ></div>
+          </div>
+
+        </div>
+
+        <div class="student-documents">
+
+          <h4>Reports & Certificates</h4>
+
+          ${documentHTML}
+
+        </div>
+
+      </div>
+
+    `;
+
+  }).join("");
+
+}
+
+
+/* PARENT-LEVEL INVOICES */
+
+function renderInvoices(invoices) {
+
+  const container =
+    document.getElementById("invoicesContainer");
+
+  if (!invoices.length) {
+    container.innerHTML = `
+      <div class="empty-state">
+        No invoices available at the moment.
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = invoices.map(invoice => {
+
+    const status = String(invoice.status || "Pending").toLowerCase();
+
+    const statusClass =
+      status === "paid" ? "" :
+      status === "overdue" ? "overdue" : "pending";
+
+    return `
+
+      <div class="invoice-card">
+
+        <div>
+
+          <h3 class="invoice-title">
+            ${escapeHTML(invoice.title || "Invoice")}
+          </h3>
+
+          <div class="invoice-details">
+
+            Invoice Number:
+            ${escapeHTML(invoice.invoiceId || "N/A")}
+            <br>
+
+            Invoice Date:
+            ${escapeHTML(invoice.date || "N/A")}
+
+          </div>
+
+          <div class="invoice-amount">
+            ${formatAmount(invoice.amount, invoice.currency)}
+          </div>
+
+          <span class="invoice-status ${statusClass}">
+            ${escapeHTML(invoice.status || "Pending")}
+          </span>
+
+        </div>
+
+        <div>
+
+          <a
+            class="invoice-link"
+            href="${escapeHTML(safeDocumentURL(invoice.url))}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Invoice
+          </a>
+
+        </div>
+
+      </div>
+
+    `;
+
+  }).join("");
+
+}
+
+
+/* PARENT UPDATES */
+
+function renderUpdates(updates) {
+
+  const container =
+    document.getElementById("updatesContainer");
+
+  if (!updates.length) {
+    container.innerHTML = `
+      <p class="student-meta">
+        No new announcements or updates.
+      </p>
+    `;
+    return;
+  }
+
+  container.innerHTML = updates.map(update => `
+
+    <div class="update-card">
+
+      <h3>${escapeHTML(update.title || "Update")}</h3>
+
+      <p>${escapeHTML(update.message || "")}</p>
+
+      <div class="update-date">
+        ${escapeHTML(update.date || "")}
+      </div>
+
+    </div>
+
+  `).join("");
+
+}
+
+
+/* LOGOUT */
+
+function logout() {
+
+  document.getElementById("dashboardScreen")
+    .classList.add("hidden");
+
+  document.getElementById("loginScreen")
+    .classList.remove("hidden");
+
+  document.getElementById("loginForm").reset();
+
+  document.getElementById("loginError").textContent = "";
+
+  document.getElementById("studentsContainer").innerHTML = "";
+  document.getElementById("invoicesContainer").innerHTML = "";
+  document.getElementById("updatesContainer").innerHTML = "";
+
+}
+
+</script>
+
+</body>
+</html>
+

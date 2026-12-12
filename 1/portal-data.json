@@ -1,0 +1,108 @@
+
+{
+  "parents": [
+    {
+      "username": "parentdemo",
+      "password": "ChangeMe123!",
+      "name": "Demo Parent",
+      "studentIds": [
+        "student01",
+        "student02",
+        "student03"
+      ],
+      "updates": [
+        {
+          "message": "Welcome to the Math. Parent Portal! You can now monitor your children's learning progress and access their documents.",
+          "date": "12 December 2026"
+        },
+        {
+          "message": "Monthly mathematics progress reports will be updated here.",
+          "date": "12 December 2026"
+        },
+        {
+          "message": "Please contact the Math. support team if you need assistance with your account or programme.",
+          "date": "12 December 2026"
+        }
+      ]
+    }
+  ],
+  "students": {
+    "student01": {
+      "name": "Jainesh",
+      "studentId": "MATH001",
+      "grade": "Grade 6",
+      "programme": "US Common Core Mathematics",
+      "trainer": "Saksham Virmani",
+      "progress": 75,
+      "status": "Active",
+      "documents": [
+        {
+          "title": "Monthly Progress Report",
+          "type": "report",
+          "date": "December 2026",
+          "url": "documents/jainesh/progress-report.pdf"
+        },
+        {
+          "title": "Fee Invoice",
+          "type": "invoice",
+          "date": "December 2026",
+          "url": "documents/jainesh/invoice.pdf"
+        },
+        {
+          "title": "Course Certificate",
+          "type": "certificate",
+          "date": "December 2026",
+          "url": "documents/jainesh/certificate.pdf"
+        }
+      ]
+    },
+    "student02": {
+      "name": "Dhriti",
+      "studentId": "MATH002",
+      "grade": "Grade 8",
+      "programme": "US Common Core Mathematics",
+      "trainer": "Saksham Virmani",
+      "progress": 60,
+      "status": "Active",
+      "documents": [
+        {
+          "title": "Monthly Progress Report",
+          "type": "report",
+          "date": "December 2026",
+          "url": "documents/dhriti/progress-report.pdf"
+        },
+        {
+          "title": "Fee Invoice",
+          "type": "invoice",
+          "date": "December 2026",
+          "url": "documents/dhriti/invoice.pdf"
+        }
+      ]
+    },
+        "student03": {
+      "name": "Dhriddti",
+      "studentId": "MATH002",
+      "grade": "Grade 8",
+      "programme": "US Common Core Mathematics",
+      "trainer": "Saksham Virmani",
+      "progress": 60,
+      "status": "Active",
+      "documents": [
+        {
+          "title": "Monthly Progress Report",
+          "type": "report",
+          "date": "December 2026",
+          "url": "documents/dhriti/progress-report.pdf"
+        },
+        {
+          "title": "Fee Invoice",
+          "type": "invoice",
+          "date": "December 2026",
+          "url": "documents/dhriti/invoice.pdf"
+        }
+      ]
+    }
+
+  }
+}
+
